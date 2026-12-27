@@ -1,16 +1,54 @@
-# React + Vite
+# 🌲 Forest Quest Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A retro-modern portfolio where projects are levels and skills are power-ups.
 
-Currently, two official plugins are available:
+**[Live demo](https://soumallaya-mukherjee.embarko.app)** · **[Showcase page](https://embarko.ai/showcase/app/soumallaya-mukherjee)** · **[Resume](https://soumallaya-mukherjee.embarko.app/resume.pdf)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Quest map:** tap a project level and a pixel explorer moves to it.
+- **Skill power-ups:** collect skill cards and track your progress.
+- **Recruiter View:** a clean, minimal page with the same content and direct links.
+- **Light and dark modes** with a warm, earthy palette.
+- **Pixel-art forest backdrop** and scroll animations that respect reduced-motion settings.
+- **Responsive layout** for phones, tablets and desktops.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+React, Vite, CSS and custom SVG pixel icons. Built with Antigravity and deployed on Embarko.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Getting Started
+
+You need Node.js and npm.
+
+```bash
+npm install
+npm run dev      # start the local server
+npm run build    # create a production build in dist/
+npm run lint     # check code quality
+```
+
+## Customising
+
+All text, links, projects and skills are in `src/data/portfolioContent.js`.
+
+- Photo: add it to `public/images/` and update `images.profilePhoto`.
+- Resume: replace `public/resume.pdf` (leave out private details, such as your phone number).
+
+## Project Structure
+
+```
+public/            images and resume
+src/
+  components/      quest map, power-ups, Recruiter View, backdrop
+  data/            portfolioContent.js
+  hooks/           scroll animation hook
+  App.jsx
+  index.css
+```
+
+## Author
+
+**Soumallaya Mukherjee**, B.Tech CSE (AI & ML), VIT Bhopal
+
+[GitHub](https://github.com/smukherjee-07) · [LinkedIn](https://www.linkedin.com/in/soumallaya-mukherjee/)
