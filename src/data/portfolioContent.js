@@ -1,0 +1,96 @@
+// All editable text, links and image paths for the portfolio.
+const project = (n, title, biome, year, icon, summary, highlights, tools, repoUrl, x, y) => ({
+  id: `level-${n}`, levelNumber: `0${n}`, title, biome, year, icon, summary,
+  highlights, tools, liveUrl: '', repoUrl, mapPosition: { x, y },
+});
+const skill = (n, name, category, note, icon) => ({ id: `skill-${n}`, name, category, note, icon });
+
+export const portfolioContent = {
+  name: 'Soumallaya Mukherjee',
+  shortTagline: 'CSE (AI & ML) Student · Aspiring ML Engineer',
+  location: 'VIT Bhopal, India',
+  availabilityBadge: 'Open to opportunities',
+  images: {
+    profilePhoto: '/images/photo.jpeg',
+    profilePhotoAlt: 'Portrait of Soumallaya Mukherjee',
+  },
+  nav: {
+    about: 'About', levels: 'Levels', powerUps: 'Power-Ups', contact: 'Contact',
+    recruiterButton: 'Recruiter View', questButton: 'Quest View',
+  },
+  about: {
+    eyebrow: 'FOREST QUEST // PORTFOLIO',
+    headline: 'Soumallaya Mukherjee',
+    intro: 'I am a B.Tech CSE (AI & ML) student at VIT Bhopal (2025–2029, CGPA 8.72/10). I build AI agents and tools, and I am working toward becoming an ML engineer. National Finalist at HackWithPune 2026 and NPTEL Elite (top 1%) in Cloud Computing.',
+    primaryCta: 'Start Quest',
+    secondaryCta: 'Recruiter View',
+    quickFacts: [
+      { label: 'Role', value: 'AI & ML Student' },
+      { label: 'Base', value: 'VIT Bhopal' },
+      { label: 'Focus', value: 'AI Agents & ML' },
+    ],
+  },
+  levelsSection: {
+    eyebrow: 'STAGE SELECT',
+    title: 'Project Levels',
+    subtitle: 'Tap a stop on the forest trail to send the explorer there and inspect the level details.',
+    helperText: 'Select any level node to move the character.',
+    activeBadge: 'Current Camp',
+    emptyLinksNote: 'Links coming soon',
+  },
+  projects: [
+    project(1, 'Ad Budget Allocation AI Agent', 'Mossy Clearing', '2026', 'campfire',
+      'An AI agent, built in a 24-hour hackathon, that splits ad budgets across 30 client campaigns while enforcing spend caps and metric limits.',
+      ['Deterministic code for math and constraints, LLMs for judgment', 'Scored 70.2/100 after a 30-minute live AI interview'],
+      ['Gemini', 'Claude', 'Local LLM'], 'https://github.com/smukherjee-07/hackerrank-orchestrate-dec26', 18, 68),
+    project(2, 'HandoverOS', 'Cedar Bridge', '2026', 'cabin',
+      'An AI knowledge handover platform that reconstructs project context, decisions and pending work from scattered sources.',
+      ['Led a 4-person team in an 11-day sprint', 'Flags conflicting or unverified insights with evidence-based checks'],
+      ['AI/LLMs', 'Backend', 'Data Engineering'], 'https://github.com/smukherjee-07/HandoverOS', 42, 34),
+    project(3, 'Decipher', 'Amber Hollow', '', 'lantern',
+      'An AI document forensics platform with a deterministic analysis pipeline and an optional local Ollama investigation workflow.',
+      ['Automated PDF report generation', 'pytest suite validated against 57 sample PDFs'],
+      ['Python', 'FastAPI', 'React', 'Ollama', 'pytest'], 'https://github.com/smukherjee-07/Decipher', 66, 66),
+    project(4, 'RedPencil', 'Summit Lookout', '', 'compass',
+      'A human-in-the-loop security assessment (VAPT) assistant where a local Qwen model proposes plans but cannot run tools directly.',
+      ['Parses and deduplicates Nmap, Nessus, Nikto and OWASP ZAP outputs', 'Generates ranked reports with source-backed CVEs'],
+      ['Ollama (Qwen)', 'Python', 'Security Parsing'], 'https://github.com/smukherjee-07/RedPencil', 84, 28),
+  ],
+  skillsSection: {
+    eyebrow: 'INVENTORY',
+    title: 'Skill Power-Ups',
+    subtitle: 'Tap each power-up card to collect it for the quest.',
+    collectAllLabel: 'Collect All',
+    resetLabel: 'Reset Bag',
+    collectedStatus: 'Collected',
+    uncollectedStatus: 'Tap to collect',
+  },
+  skills: [
+    skill(1, 'Python', 'Language', 'Used in Decipher and RedPencil', 'leaf'),
+    skill(2, 'C++, Java, C, SQL', 'Languages', 'Programming and database languages', 'scroll'),
+    skill(3, 'AI Agents & LLMs', 'AI', 'Including prompt engineering', 'potion'),
+    skill(4, 'PyTorch & Data Science', 'ML', 'Data science basics', 'gem'),
+    skill(5, 'Node.js & REST APIs', 'Backend', 'Backend and API integration', 'shield'),
+    skill(6, 'Cloud, Git & GitHub', 'Tools', 'Cloud computing and version control', 'mushroom'),
+  ],
+  links: {
+    resume: '/resume.pdf',
+    github: 'https://github.com/smukherjee-07',
+    linkedin: 'https://www.linkedin.com/in/soumallaya-mukherjee/',
+    email: 'mukherjeesoumallaya@gmail.com',
+    website: '',
+  },
+  contact: {
+    eyebrow: 'CAMPFIRE MAIL',
+    title: 'Get in Touch',
+    subtitle: 'Reach out for collaborations, internships or a friendly chat about AI.',
+    emailLabel: 'Email', githubLabel: 'GitHub', linkedinLabel: 'LinkedIn', resumeLabel: 'Resume',
+    placeholderHint: 'Link coming soon',
+  },
+  recruiter: {
+    summaryHeading: 'Summary', projectsHeading: 'Projects', skillsHeading: 'Skills',
+    contactHeading: 'Contact & Links', missingLinkLabel: 'Link coming soon',
+    switchBackLabel: 'Back to Forest Quest',
+  },
+  footer: { note: 'Built as a forest quest portfolio by Soumallaya Mukherjee.' },
+};
